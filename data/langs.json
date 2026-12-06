@@ -1,0 +1,30 @@
+{
+  "ko": {
+    "flag": "🇰🇷",
+    "name": "한국어"
+  },
+  "en": {
+    "flag": "🇺🇸",
+    "name": "English"
+  },
+  "ja": {
+    "flag": "🇯🇵",
+    "name": "日本語"
+  },
+  "zh": {
+    "flag": "🇨🇳",
+    "name": "中文"
+  },
+  "es": {
+    "flag": "🇪🇸",
+    "name": "Español"
+  },
+  "fr": {
+    "flag": "🇫🇷",
+    "name": "Français"
+  },
+  "de": {
+    "flag": "🇩🇪",
+    "name": "Deutsch"
+  }
+}

@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>의사소통 카드</title>
+<meta property="og:title" content="의사소통 카드">
+<meta property="og:description" content="청각장애인을 위한 의사소통 도우미 · Communication aid for the deaf">
+<meta property="og:image" content="https://talk-card.vercel.app/icon.png">
+<meta property="og:url" content="https://talk-card.vercel.app">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0ea5e9">
+<meta name="apple-mobile-web-app-title" content="의사소통 카드">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--accent:#0284c7;--pink:#db2777;--bg:#f0f4f8;--surface:#fff;--text:#1e293b;--muted:#64748b;--border:#cbd5e1;--card-font:16px;--card-emoji:36px;--cap-size:30px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans KR',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;padding-bottom:100px}
+button{font-family:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hidden{display:none!important}
+.text-only .emo{display:none!important}
+body.font-lg{--card-font:20px;--card-emoji:46px}
+
+/* 헤더 */
+header{background:linear-gradient(135deg,#0ea5e9,#6366f1 55%,#ec4899);color:#fff;padding:10px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;position:sticky;top:0;z-index:50;flex-wrap:wrap}
+header h1{font-size:19px;font-weight:900}
+.hbtn{min-height:44px;padding:0 12px;border-radius:22px;border:1.5px solid rgba(255,255,255,.7);background:rgba(255,255,255,.2);color:#fff;font-size:14px;font-weight:700}
+
+/* 언어 줄 */
+.langbar{display:flex;gap:6px;overflow-x:auto;padding:8px 10px;background:#f8fafc;border-bottom:1px solid var(--border);scrollbar-width:none}
+.langbar::-webkit-scrollbar,.tabs::-webkit-scrollbar{display:none}
+.chip-btn{flex:0 0 auto;min-height:42px;padding:0 14px;border-radius:22px;border:2px solid var(--border);background:#fff;color:var(--muted);font-size:15px;font-weight:700}
+.chip-btn.active{background:var(--pink);border-color:var(--pink);color:#fff}
+
+/* 직접 입력 + 검색 */
+.quick{padding:10px 12px;background:var(--surface);border-bottom:1px solid var(--border)}
+.big-input-btn{width:100%;min-height:54px;border-radius:14px;border:2px dashed var(--pink);background:rgba(219,39,119,.07);color:var(--pink);font-size:17px;font-weight:800}
+.search{padding:10px 12px;background:var(--surface)}
+.search input{width:100%;min-height:48px;padding:0 16px;border-radius:24px;border:2px solid var(--border);font:inherit;font-size:16px;background:#fff;color:var(--text)}
+
+/* 내 카드 / 저장한 문장 (위쪽에 모음) */
+.my{background:var(--surface);padding:4px 12px 12px;border-bottom:1px solid var(--border)}
+.my h2{font-size:14px;color:#b45309;margin:10px 0 8px;font-weight:800}
+.my h2.sv{color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;min-height:44px;border-radius:22px;border:2px solid #fcd34d;background:#fffbeb;font-size:15px;font-weight:700;padding-left:4px}
+.chip.sv{border-color:var(--border);background:#fff}
+.chip .txt{padding:0 10px;min-height:44px;display:inline-flex;align-items:center;gap:4px}
+.chip .x{min-width:40px;min-height:40px;border:none;border-radius:50%;background:transparent;color:var(--muted);font-size:20px}
+.empty{font-size:14px;color:var(--muted);padding:4px 0}
+
+/* 카테고리 탭 */
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:var(--surface);border-bottom:1px solid var(--border);scrollbar-width:none}
+.tab{flex:0 0 auto;min-height:44px;padding:0 14px;border-radius:22px;border:2px solid var(--border);background:#fff;color:var(--muted);font-size:15px;font-weight:600}
+.tab.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:800}
+
+/* 카드 */
+.section{padding:14px 12px 2px}
+.section h3{font-size:18px;color:var(--accent);margin-bottom:10px;font-weight:800}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{position:relative;background:#fff;border:2px solid #e2e8f0;border-radius:16px;min-height:100px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:14px 30px 12px 8px;text-align:center;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.06);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.card:active{transform:scale(.97);background:#e0f2fe;border-color:var(--accent)}
+.card .emo{font-size:var(--card-emoji);line-height:1}
+.card .txt{font-size:var(--card-font);font-weight:600;line-height:1.4;word-break:keep-all}
+.card .more{position:absolute;top:2px;right:2px;width:40px;height:40px;border:none;border-radius:50%;background:transparent;color:var(--muted);font-size:20px;font-weight:900}
+.card .more:active{background:#e2e8f0}
+
+/* 공통 시트(팝업 창) */
+.overlay{position:fixed;inset:0;background:rgba(15,23,42,.55);display:none;align-items:flex-end;justify-content:center;z-index:200}
+.overlay.show{display:flex}
+.sheet-box{background:#fff;width:100%;max-width:560px;max-height:88vh;overflow:auto;border-radius:22px 22px 0 0;padding:14px 16px 26px;animation:up .2s ease}
+@keyframes up{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+.sheet-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;font-size:17px;font-weight:800;word-break:keep-all}
+.x-btn{flex:0 0 auto;width:46px;height:46px;border-radius:50%;border:2px solid var(--border);background:#fff;font-size:18px;color:var(--muted)}
+.row-btn{display:flex;width:100%;min-height:54px;align-items:center;padding:0 14px;border:none;border-bottom:1px solid #e2e8f0;background:#fff;font-size:17px;font-weight:700;text-align:left;color:var(--text);text-decoration:none}
+.set-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #e2e8f0;font-size:16px;font-weight:700;flex-wrap:wrap}
+.seg{display:flex;border:2px solid var(--border);border-radius:14px;overflow:hidden}
+.seg button{min-height:46px;padding:0 14px;border:none;background:#fff;font-size:15px;font-weight:700;color:var(--muted)}
+.seg button.active{background:var(--accent);color:#fff}
+.btn-main{width:100%;min-height:56px;border:none;border-radius:14px;background:var(--pink);color:#fff;font-size:18px;font-weight:800}
+.btn-sub{flex:1;min-height:50px;padding:0 12px;border-radius:12px;border:2px solid var(--accent);background:#fff;color:var(--accent);font-size:16px;font-weight:700}
+.in-row{display:flex;gap:8px;margin-bottom:12px}
+.in-row input{min-height:52px;border:2px solid var(--border);border-radius:12px;font:inherit;font-size:17px;padding:0 12px;background:#fff;color:var(--text)}
+.in-row .emo-in{width:72px;text-align:center;font-size:22px;flex:none}
+.in-row .txt-in{flex:1;min-width:0}
+.in-acts{display:flex;gap:8px;margin-top:10px}
+.help-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #e2e8f0;font-size:15px;line-height:1.5}
+.help-item .hi{font-size:26px;flex:0 0 auto}
+.help-item b{font-size:16px}
+
+/* 큰 카드 보기 */
+#display{align-items:center;background:rgba(15,23,42,.94);padding:12px}
+.big{background:#fff;border-radius:24px;width:min(94vw,560px);max-height:94vh;overflow:auto;padding:26px 16px 18px;text-align:center;position:relative}
+.big-close{position:absolute;top:10px;right:10px;width:46px;height:46px;border-radius:50%;border:2px solid var(--border);background:#fff;font-size:18px;color:var(--muted)}
+.big .emo{font-size:96px;line-height:1;margin-bottom:12px}
+.big .txt{font-size:clamp(28px,7vw,40px);font-weight:700;line-height:1.3;word-break:keep-all;margin:6px 0 14px}
+.big .read{min-height:50px;padding:0 22px;border-radius:25px;border:2px solid var(--accent);background:#fff;color:var(--accent);font-size:17px;font-weight:800}
+.tr-title{font-size:14px;color:var(--muted);font-weight:700;margin:18px 0 8px}
+.tr-btns{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.tr-btns .chip-btn{min-height:40px;font-size:14px;padding:0 12px}
+.tr-result{margin-top:12px;background:#f0f9ff;border:2px solid #bae6fd;border-radius:14px;padding:12px;display:none}
+.tr-result.show{display:block}
+.tr-result .lab{font-size:13px;color:var(--accent);font-weight:700;margin-bottom:4px}
+.tr-result .out{font-size:22px;font-weight:700;word-break:keep-all;line-height:1.4}
+.tr-result .read{margin-top:8px;min-height:44px;font-size:15px}
+
+/* 실시간 자막 */
+#capBtn{position:fixed;right:14px;bottom:18px;min-height:56px;padding:0 20px;border-radius:28px;border:none;background:linear-gradient(135deg,#0ea5e9,#6366f1);color:#fff;font-size:17px;font-weight:800;box-shadow:0 6px 18px rgba(14,165,233,.45);z-index:140}
+#capBtn.on{background:linear-gradient(135deg,#f87171,#ec4899)}
+#caption{position:fixed;left:0;right:0;bottom:0;max-width:100vw;overflow:hidden;background:#0f172a;color:#fff;z-index:150;border-radius:20px 20px 0 0;display:none;flex-direction:column;max-height:78vh;box-shadow:0 -6px 24px rgba(0,0,0,.35)}
+#caption.show{display:flex}
+#caption.full{top:0;max-height:none;border-radius:0}
+.cap-head{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid #334155;flex-wrap:wrap}
+.cap-title{font-size:16px;font-weight:800;margin-right:auto;display:flex;align-items:center;gap:8px}
+.dot{width:12px;height:12px;border-radius:50%;background:#475569}
+.dot.on{background:#4ade80;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.25}}
+.cap-status{font-size:13px;color:#94a3b8;font-weight:700}
+.cap-x{width:44px;height:44px;border-radius:50%;border:2px solid #475569;background:transparent;color:#cbd5e1;font-size:17px}
+.cap-langs{display:flex;gap:8px;padding:8px 12px;flex-wrap:wrap;align-items:center}
+.cap-langs label{font-size:13px;color:#94a3b8;font-weight:700;display:flex;flex-direction:column;gap:4px;flex:1 1 140px;min-width:0}
+.cap-select{width:100%;min-width:0;min-height:44px;border-radius:10px;padding:0 8px;font:inherit;font-size:15px;background:#1e293b;color:#fff;border:1.5px solid #475569}
+.cap-warn{font-size:13px;color:#fbbf24;padding:0 12px 6px}
+.cap-body{flex:1;overflow:auto;padding:14px 18px;min-height:110px}
+#capFinal{font-size:var(--cap-size);font-weight:700;line-height:1.4;word-break:keep-all}
+#capFinal.ph{color:#64748b;font-weight:600}
+#capInterim{font-size:calc(var(--cap-size)*.7);color:#94a3b8;margin-top:6px;word-break:keep-all}
+#capTrans{background:#1e3a5f;border-radius:12px;padding:10px 12px;margin:0 12px 10px;font-size:20px;font-weight:700;display:none;word-break:keep-all;line-height:1.4}
+#capTrans.show{display:block}
+.cap-foot{display:flex;gap:8px;padding:10px 12px 22px;border-top:1px solid #334155;flex-wrap:wrap}
+.cap-main{flex:1 1 100%;min-height:56px;border:none;border-radius:14px;background:#4ade80;color:#0f172a;font-size:18px;font-weight:800}
+.cap-main.on{background:#f87171;color:#fff}
+.cap-sub{flex:1 1 0;min-width:0;min-height:50px;padding:0 6px;border-radius:14px;border:2px solid #475569;background:transparent;color:#e2e8f0;font-size:14px;font-weight:700;white-space:nowrap}
+
+/* 첫 설정 화면 */
+#setup{position:fixed;inset:0;background:var(--bg);z-index:300;overflow:auto;padding:26px 16px 40px;display:none}
+#setup.show{display:block}
+#setup h1{font-size:24px;font-weight:900;margin-bottom:6px}
+#setup .intro{font-size:15px;color:var(--muted);line-height:1.5}
+.setup-sec{margin-top:22px}
+.setup-sec h2{font-size:16px;margin-bottom:10px;font-weight:800}
+.lang-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lang-grid .chip-btn{width:100%}
+.ver-grid{display:grid;gap:12px}
+.ver{background:#fff;border:3px solid var(--border);border-radius:18px;padding:14px;text-align:left;color:var(--text)}
+.ver.sel{border-color:var(--pink)}
+.ver-title{font-size:17px;font-weight:800;margin-bottom:8px}
+.prev{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.prev div{background:#f8fafc;border:1px solid var(--border);border-radius:10px;padding:8px 6px;font-size:14px;font-weight:600;text-align:center;min-height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;word-break:keep-all}
+.prev .e{font-size:24px;line-height:1}
+.prev.tp .e{display:none}
+.start-btn{width:100%;min-height:60px;border:none;border-radius:16px;background:linear-gradient(135deg,#0ea5e9,#6366f1);color:#fff;font-size:19px;font-weight:800;margin-top:26px}
+
+/* 알림 줄 */
+#toast{position:fixed;left:12px;right:12px;bottom:92px;background:#1e293b;color:#fff;border-radius:14px;padding:12px 14px;display:none;align-items:center;justify-content:space-between;gap:8px;z-index:260;font-size:15px;font-weight:700}
+#toast.show{display:flex}
+#toastUndo{min-height:44px;padding:0 14px;border-radius:12px;border:2px solid #4ade80;background:transparent;color:#4ade80;font-weight:800;display:none}
+#toastUndo.show{display:inline-block}
+</style>
+</head>
+<body>
+
+<div id="setup"></div>
+
+<header>
+  <h1 id="appTitle"></h1>
+  <div style="display:flex;gap:8px">
+    <button class="hbtn" id="btnSettings"></button>
+    <button class="hbtn" id="btnHelp"></button>
+  </div>
+</header>
+
+<nav class="langbar" id="langBar" aria-label="language"></nav>
+
+<div class="quick"><button class="big-input-btn" id="btnInput"></button></div>
+
+<div class="search"><input id="q" type="search" autocomplete="off"></div>
+
+<section class="my" id="myArea">
+  <h2 id="myTitle"></h2>
+  <div class="chips" id="myChips"></div>
+  <h2 class="sv" id="savedTitle"></h2>
+  <div class="chips" id="savedChips"></div>
+</section>
+
+<nav class="tabs" id="tabs" aria-label="categories"></nav>
+<main id="sections"></main>
+
+<!-- 공통 시트 -->
+<div class="overlay" id="sheet">
+  <div class="sheet-box">
+    <div class="sheet-head"><span id="sheetTitle"></span><button class="x-btn" id="sheetX" aria-label="close">✕</button></div>
+    <div id="sheetBody"></div>
+  </div>
+</div>
+
+<!-- 큰 카드 보기 -->
+<div class="overlay" id="display">
+  <div class="big">
+    <button class="big-close" id="bigX" aria-label="close">✕</button>
+    <div class="emo" id="bigEmo"></div>
+    <div class="txt" id="bigTxt"></div>
+    <button class="read" id="bigRead"></button>
+    <div class="tr-title" id="trTitle"></div>
+    <div class="tr-btns" id="trBtns"></div>
+    <div class="tr-result" id="trResult">
+      <div class="lab" id="trLab"></div>
+      <div class="out" id="trOut"></div>
+      <button class="read" id="trRead"></button>
+    </div>
+  </div>
+</div>
+
+<!-- 실시간 자막 -->
+<button id="capBtn"></button>
+<section id="caption" aria-live="polite">
+  <div class="cap-head">
+    <div class="cap-title"><span class="dot" id="capDot"></span><span id="capTitle"></span></div>
+    <span class="cap-status" id="capStatus"></span>
+    <button class="cap-x" id="capClose" aria-label="close">✕</button>
+  </div>
+  <div class="cap-langs">
+    <label><span id="capFromLbl"></span><select class="cap-select" id="capFrom"></select></label>
+    <label><span id="capToLbl"></span><select class="cap-select" id="capTo"></select></label>
+  </div>
+  <div class="cap-warn hidden" id="capWarn"></div>
+  <div class="cap-body"><div id="capFinal"></div><div id="capInterim"></div></div>
+  <div id="capTrans"></div>
+  <div class="cap-foot">
+    <button class="cap-main" id="capMain"></button>
+    <button class="cap-sub" id="capClear"></button>
+    <button class="cap-sub" id="capSmaller">A−</button>
+    <button class="cap-sub" id="capBigger">A+</button>
+    <button class="cap-sub" id="capFull"></button>
+  </div>
+</section>
+
+<div id="toast"><span id="toastMsg"></span><button id="toastUndo"></button></div>
+
+<script>
+// ── 기본 설정 ──────────────────────────────────
+const LANGS = ['ko','en','ja','zh','es','fr','de'];
+const LOCALE = {ko:'ko-KR',en:'en-US',ja:'ja-JP',zh:'zh-CN',es:'es-ES',fr:'fr-FR',de:'de-DE'};
+const GT = {ko:'ko',en:'en',ja:'ja',zh:'zh-CN',es:'es',fr:'fr',de:'de'};
+const KEY = 'cc2';
+
+let DATA = {cards:null, ui:null, langs:null};
+let S = {setupDone:false, lang:'ko', version:'emoji', font:'sm', autoRead:false,
+         captionLang:null, capSize:30, myCards:[], saved:[], hidden:[]};
+let tab = 'all';            // 'all' 또는 카테고리 번호
+let cur = null;             // 지금 크게 보고 있는 카드 {id, emoji, text}
+let curTrans = null;        // 번역 결과 {text, lang}
+let setupTmp = {lang:'ko', version:'emoji'};
+let lastHidden = null;
+let toastTimer = null;
+let sheetHandler = null;
+let suppressClick = false;
+
+// ── 작은 도우미 함수 ──────────────────────────
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tr = (k, lang = S.lang) => (DATA.ui[lang] && DATA.ui[lang][k]) ?? DATA.ui.ko[k] ?? k;
+const T = k => tr(k);
+
+// ── 저장 / 불러오기 ───────────────────────────
+function save(){
+  localStorage.setItem(KEY, JSON.stringify(S));
+}
+function load(){
+  const raw = localStorage.getItem(KEY);
+  if (raw) { S = {...S, ...JSON.parse(raw)}; return; }
+  migrateOld();
+}
+// 예전 버전 저장 데이터를 새 형식으로 옮기기 (한 번만 실행)
+function migrateOld(){
+  const get = k => { try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } };
+  const hasOld = ['lang','emojiMode','favoriteCards','hiddenCards','customCards'].some(k => localStorage.getItem(k) !== null);
+  if (!hasOld) return;
+  const ko = DATA.cards.ko;
+  const findId = (text, catKey) => {
+    for (let ci = 0; ci < ko.length; ci++) {
+      if (catKey !== undefined && ko[ci].key !== catKey) continue;
+      const ii = ko[ci].items.findIndex(x => x.text === text);
+      if (ii >= 0) return ci + '-' + ii;
+    }
+    return null;
+  };
+  S.lang = localStorage.getItem('lang') || 'ko';
+  S.setupDone = localStorage.getItem('emojiMode') !== null;
+  S.version = localStorage.getItem('emojiMode') || 'emoji';
+  S.font = localStorage.getItem('fontSize') || 'sm';
+  S.autoRead = localStorage.getItem('voiceEnabled') === 'on';
+  (get('favoriteCards') || []).forEach(f => {
+    const id = findId(f.text);
+    S.myCards.push(id || {emoji: f.emoji, text: f.text});
+  });
+  (get('hiddenCards') || []).forEach(h => {
+    const id = findId(h.text, h.cat);
+    if (id) S.hidden.push(id);
+  });
+  S.saved = (get('customCards') || []).map(c => ({emoji: c.emoji, text: c.text}));
+  save();
+}
+
+// 카드 번호(예: "1-3")로 카드 정보 찾기 — 언어가 바뀌어도 같은 카드
+function cardAt(id, lang = S.lang){
+  const [ci, ii] = id.split('-').map(Number);
+  const cat = DATA.cards[lang] && DATA.cards[lang][ci];
+  if (!cat || !cat.items[ii]) return null;
+  return {id, emoji: cat.items[ii].emoji, text: cat.items[ii].text, catKey: cat.key};
+}
+function entryView(e){
+  return typeof e === 'string' ? cardAt(e) : {id:null, emoji:e.emoji, text:e.text};
+}
+
+// ── 언어 줄 / 카테고리 탭 ─────────────────────
+function renderLangBar(){
+  $('langBar').innerHTML = LANGS.map(l =>
+    `<button class="chip-btn ${l===S.lang?'active':''}" data-lang="${l}">${DATA.langs[l].flag} ${DATA.langs[l].name}</button>`
+  ).join('');
+}
+function renderTabs(){
+  const cats = DATA.cards[S.lang];
+  let html = `<button class="tab ${tab==='all'?'active':''}" data-tab="all">${esc(T('tabAll'))}</button>`;
+  cats.forEach((c, i) => {
+    html += `<button class="tab ${tab===i?'active':''}" data-tab="${i}">${c.emoji} ${esc(c.key)}</button>`;
+  });
+  $('tabs').innerHTML = html;
+}
+
+// ── 카드 목록 ─────────────────────────────────
+function cardHTML(x){
+  return `<div class="card" data-id="${x.id}" role="button" tabindex="0">
+    <span class="emo">${esc(x.emoji)}</span>
+    <span class="txt">${esc(x.text)}</span>
+    <button class="more" data-more="${x.id}" aria-label="menu">⋯</button>
+  </div>`;
+}
+function renderSections(){
+  const q = $('q').value.trim().toLowerCase();
+  let html = '';
+  DATA.cards[S.lang].forEach((c, ci) => {
+    if (tab !== 'all' && tab !== ci) return;
+    const items = c.items
+      .map((it, ii) => ({id: ci + '-' + ii, emoji: it.emoji, text: it.text}))
+      .filter(x => !S.hidden.includes(x.id) && (!q || x.text.toLowerCase().includes(q)));
+    if (!items.length) return;
+    html += `<section class="section"><h3>${c.emoji} ${esc(c.key)}</h3><div class="grid">${items.map(cardHTML).join('')}</div></section>`;
+  });
+  $('sections').innerHTML = html || `<p class="empty" style="padding:24px 16px;font-size:16px">🔍</p>`;
+}
+
+// ── 내 카드 / 저장한 문장 ─────────────────────
+function renderMy(){
+  $('myTitle').textContent = T('myCards');
+  $('savedTitle').textContent = T('savedTitle');
+  if (!S.myCards.length) {
+    $('myChips').innerHTML = `<span class="empty">${esc(T('emptyMy'))}</span>`;
+  } else {
+    $('myChips').innerHTML = S.myCards.map((e, i) => {
+      const v = entryView(e);
+      return v ? `<span class="chip"><span class="txt" data-my="${i}"><span class="emo">${esc(v.emoji)}</span>${esc(v.text)}</span><button class="x" data-del-my="${i}" aria-label="delete">×</button></span>` : '';
+    }).join('');
+  }
+  if (!S.saved.length) {
+    $('savedChips').innerHTML = `<span class="empty">${esc(T('emptySaved'))}</span>`;
+  } else {
+    $('savedChips').innerHTML = S.saved.map((s, i) =>
+      `<span class="chip sv"><span class="txt" data-saved="${i}"><span class="emo">${esc(s.emoji)}</span>${esc(s.text)}</span><button class="x" data-del-saved="${i}" aria-label="delete">×</button></span>`
+    ).join('');
+  }
+}
+
+// ── 큰 카드 보기 ──────────────────────────────
+function showCardById(id){
+  const x = cardAt(id);
+  if (!x) return;
+  cur = {id, emoji: x.emoji, text: x.text};
+  openDisplay();
+}
+function showCustom(emoji, text){
+  cur = {id: null, emoji, text};
+  openDisplay();
+}
+function openDisplay(){
+  $('bigEmo').textContent = cur.emoji;
+  $('bigTxt').textContent = cur.text;
+  $('bigRead').textContent = T('speakBtn');
+  $('trTitle').textContent = T('translateTo');
+  $('trRead').textContent = T('speakBtn');
+  $('trResult').classList.remove('show');
+  curTrans = null;
+  $('trBtns').innerHTML = LANGS.filter(l => l !== S.lang).map(l =>
+    `<button class="chip-btn" data-tr="${l}">${DATA.langs[l].flag} ${DATA.langs[l].name}</button>`
+  ).join('');
+  $('display').classList.add('show');
+  if (S.autoRead) speak(cur.text, S.lang);
+}
+function closeDisplay(){
+  if ('speechSynthesis' in window) speechSynthesis.cancel();
+  $('display').classList.remove('show');
+}
+function speak(text, lang){
+  if (!('speechSynthesis' in window) || !text) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = LOCALE[lang] || 'ko-KR';
+  u.rate = 0.92;
+  speechSynthesis.speak(u);
+}
+
+// 무료 번역 (번역 결과는 기억해 둠)
+const tCache = {};
+async function translateFree(text, from, to){
+  const key = from + '>' + to + '|' + text;
+  if (tCache[key]) return tCache[key];
+  const url = 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=' + GT[from] + '&tl=' + GT[to] + '&dt=t&q=' + encodeURIComponent(text);
+  const r = await fetch(url);
+  if (!r.ok) throw new Error('http ' + r.status);
+  const d = await r.json();
+  const out = (d[0] || []).map(s => s && s[0]).filter(Boolean).join('');
+  if (!out) throw new Error('empty');
+  tCache[key] = out;
+  return out;
+}
+async function doTranslate(target){
+  if (!cur) return;
+  const box = $('trResult');
+  box.classList.add('show');
+  $('trLab').textContent = DATA.langs[target].flag + ' ' + DATA.langs[target].name;
+  $('trOut').textContent = '…';
+  try {
+    const x = cur.id ? cardAt(cur.id, target) : null;   // 카드는 미리 준비된 번역을 바로 사용
+    const text = x ? x.text : await translateFree(cur.text, S.lang, target);
+    curTrans = {text, lang: target};
+    $('trOut').textContent = text;
+  } catch (e) {
+    curTrans = null;
+    $('trOut').textContent = T('errTranslate');
+  }
+}
+
+// ── 공통 시트 ─────────────────────────────────
+function sheet(title, html, handler){
+  $('sheetTitle').textContent = title;
+  $('sheetBody').innerHTML = html;
+  sheetHandler = handler;
+  $('sheet').classList.add('show');
+}
+function closeSheet(){
+  $('sheet').classList.remove('show');
+  sheetHandler = null;
+}
+
+// 카드 ⋯ 메뉴
+function openCardMenu(id){
+  const x = cardAt(id);
+  if (!x) return;
+  const isFav = S.myCards.includes(id);
+  sheet(x.emoji + ' ' + x.text, `
+    <button class="row-btn" data-act="show">${esc(T('optShow'))}</button>
+    <button class="row-btn" data-act="fav">${esc(T(isFav ? 'optUnfav' : 'optFav'))}</button>
+    <button class="row-btn" data-act="hide">${esc(T('optHide'))}</button>`,
+  act => {
+    closeSheet();
+    if (act === 'show') showCardById(id);
+    if (act === 'fav') toggleMy(id);
+    if (act === 'hide') hideCard(id);
+  });
+}
+
+// ── 내 카드 / 숨기기 / 알림 ───────────────────
+function toggleMy(id){
+  const i = S.myCards.indexOf(id);
+  if (i >= 0) { S.myCards.splice(i, 1); showToast(T('removed')); }
+  else { S.myCards.push(id); showToast(T('added')); }
+  save(); renderMy();
+}
+function hideCard(id){
+  if (!S.hidden.includes(id)) S.hidden.push(id);
+  lastHidden = id;
+  save(); renderSections();
+  showToast(T('hiddenToast'), T('undo'), () => unhideCard(id));
+}
+function unhideCard(id){
+  S.hidden = S.hidden.filter(x => x !== id);
+  save(); renderSections();
+}
+function showToast(msg, actLabel, action){
+  $('toastMsg').textContent = msg;
+  const b = $('toastUndo');
+  b.textContent = actLabel || '';
+  b.classList.toggle('show', !!actLabel);
+  b.onclick = () => { if (action) action(); hideToast(); };
+  $('toast').classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(hideToast, 3500);
+}
+function hideToast(){ $('toast').classList.remove('show'); }
+
+// ── 직접 입력 ─────────────────────────────────
+function openInput(){
+  sheet(T('inputTitle'), `
+    <div class="in-row">
+      <input class="emo-in" id="inEmo" maxlength="4" placeholder="😊" aria-label="emoji">
+      <input class="txt-in" id="inTxt" placeholder="${esc(T('inputPlaceholder'))}" aria-label="text">
+    </div>
+    <button class="btn-main" data-act="show">${esc(T('btnShow'))}</button>
+    <div class="in-acts">
+      <button class="btn-sub" data-act="save">${esc(T('btnSave'))}</button>
+      <button class="btn-sub" data-act="fav">${esc(T('optFav'))}</button>
+    </div>`,
+  act => {
+    const text = $('inTxt').value.trim();
+    const emoji = $('inEmo').value.trim() || '💬';
+    if (!text) { showToast(T('needText')); return; }
+    if (act === 'show') { closeSheet(); showCustom(emoji, text); }
+    if (act === 'save') {
+      if (!S.saved.some(s => s.text === text)) S.saved.push({emoji, text});
+      save(); renderMy(); closeSheet();
+    }
+    if (act === 'fav') {
+      if (!S.myCards.some(e => typeof e !== 'string' && e.text === text)) S.myCards.push({emoji, text});
+      save(); renderMy(); closeSheet(); showToast(T('added'));
+    }
+  });
+  setTimeout(() => { const el = $('inTxt'); if (el) el.focus(); }, 200);
+}
+
+// ── 설정 / 숨긴 카드 / 사용법 ─────────────────
+function openSettings(){
+  sheet(T('settings'), `
+    <div class="set-row"><span>${esc(T('settingsFont'))}</span>
+      <div class="seg">
+        <button class="${S.font==='sm'?'active':''}" data-act="f-sm">${esc(T('fontSm'))}</button>
+        <button class="${S.font==='lg'?'active':''}" data-act="f-lg">${esc(T('fontLg'))}</button>
+      </div></div>
+    <div class="set-row"><span>${esc(T('settingsVersion'))}</span>
+      <div class="seg">
+        <button class="${S.version==='emoji'?'active':''}" data-act="v-emoji">${esc(T('vEmoji'))}</button>
+        <button class="${S.version==='text'?'active':''}" data-act="v-text">${esc(T('vText'))}</button>
+      </div></div>
+    <div class="set-row"><span>${esc(T('settingsVoice'))}</span>
+      <div class="seg">
+        <button class="${S.autoRead?'active':''}" data-act="a-on">${esc(T('voiceOn'))}</button>
+        <button class="${!S.autoRead?'active':''}" data-act="a-off">${esc(T('voiceOff'))}</button>
+      </div></div>
+    <div style="margin-top:8px"><button class="row-btn" data-act="hidden">${esc(T('hiddenRestore'))} (${S.hidden.length})</button>
+    <a class="row-btn" href="mailto:haen0924@gmail.com">${esc(T('popupFeedback'))}</a></div>`,
+  act => {
+    if (act === 'f-sm' || act === 'f-lg') S.font = act.slice(2);
+    if (act === 'v-emoji' || act === 'v-text') S.version = act.slice(2) === 'emoji' ? 'emoji' : 'text';
+    if (act === 'a-on') S.autoRead = true;
+    if (act === 'a-off') S.autoRead = false;
+    if (act === 'hidden') { openHidden(); return; }
+    save(); applyPrefs(); openSettings();
+  });
+}
+function openHidden(){
+  const list = S.hidden.map(id => cardAt(id)).filter(Boolean);
+  const body = list.length
+    ? list.map(x => `<div class="row-btn" style="justify-content:space-between">
+        <span>${esc(x.emoji)} ${esc(x.text)}</span>
+        <button class="chip-btn" data-act="r:${x.id}">${esc(T('restore'))}</button></div>`).join('')
+    : `<p class="empty" style="padding:12px 0">${esc(T('noHidden'))}</p>`;
+  sheet(T('hiddenTitle'), body + `<button class="btn-sub" style="width:100%;margin-top:14px" data-act="back">${esc(T('close'))}</button>`,
+  act => {
+    if (act.startsWith('r:')) { unhideCard(act.slice(2)); openHidden(); }
+    if (act === 'back') { openSettings(); }
+  });
+}
+function openHelp(){
+  const items = (DATA.ui[S.lang] && DATA.ui[S.lang].helpItems) || DATA.ui.ko.helpItems;
+  sheet(T('helpTitle'), items.map(([icon, title, desc]) =>
+    `<div class="help-item"><span class="hi">${icon}</span><div><b>${esc(title)}</b><br>${esc(desc)}</div></div>`
+  ).join('') + `<button class="btn-sub" style="width:100%;margin-top:12px" data-act="x">${esc(T('close'))}</button>`,
+  () => closeSheet());
+}
+
+// ── 실시간 자막 ───────────────────────────────
+let rec = null, capOn = false, capFinal = '', capInterim = '', capLastFinal = '', capTimer = null;
+const capLang = () => S.captionLang || S.lang;
+let capTo = null;
+
+function makeRec(){
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const r = new SR();
+  r.lang = LOCALE[capLang()] || 'ko-KR';
+  r.continuous = true;
+  r.interimResults = true;
+  r.onresult = e => {
+    let interim = '', gotFinal = false;
+    for (let i = e.resultIndex; i < e.results.length; i++) {
+      const res = e.results[i];
+      const t = res[0].transcript.trim();
+      if (!t) continue;
+      if (res.isFinal) {
+        if (t !== capLastFinal) { capFinal += (capFinal ? ' ' : '') + t; capLastFinal = t; gotFinal = true; }
+      } else {
+        interim += t + ' ';
+      }
+    }
+    capInterim = interim.trim();
+    renderCapText();
+    if (gotFinal) { clearTimeout(capTimer); capTimer = setTimeout(translateCaption, 600); }
+  };
+  r.onerror = e => {
+    if (e.error === 'not-allowed' || e.error === 'service-not-allowed') { alert(T('errMic')); stopCaption(); }
+  };
+  r.onend = () => {       // 인식이 자동으로 멈추면 다시 시작
+    if (!capOn) return;
+    rec = makeRec();
+    try { rec.start(); } catch (err) { setTimeout(() => { if (capOn) startCaption(); }, 300); }
+  };
+  return r;
+}
+function startCaption(){
+  if (!(window.SpeechRecognition || window.webkitSpeechRecognition)) { alert(T('errStt')); return; }
+  capOn = true;
+  rec = makeRec();
+  try { rec.start(); } catch (e) {}
+  renderCaption();
+}
+function stopCaption(){
+  capOn = false;
+  if (rec) { rec.onend = null; try { rec.stop(); } catch (e) {} rec = null; }
+  capInterim = '';
+  renderCaption();
+}
+function clearCaption(){
+  capFinal = ''; capInterim = ''; capLastFinal = '';
+  $('capTrans').classList.remove('show');
+  renderCaption();
+}
+async function translateCaption(){
+  const target = $('capTo').value;
+  const src = capLang();
+  const text = capFinal.slice(-300).trim();
+  const box = $('capTrans');
+  if (!text || target === src) { box.classList.remove('show'); return; }
+  box.classList.add('show');
+  box.textContent = '…';
+  try { box.textContent = await translateFree(text, src, target); }
+  catch (e) { box.textContent = T('errTranslate'); }
+}
+function renderCapText(){
+  const f = $('capFinal');
+  f.textContent = capFinal || T('captionPlaceholder');
+  f.classList.toggle('ph', !capFinal);
+  $('capInterim').textContent = capInterim;
+  const body = f.parentElement;
+  body.scrollTop = body.scrollHeight;
+}
+function renderCaption(){
+  const on = capOn;
+  $('capDot').classList.toggle('on', on);
+  $('capStatus').textContent = on ? T('captionListening') : T('captionWait');
+  $('capMain').textContent = on ? T('captionStop') : T('captionStart');
+  $('capMain').classList.toggle('on', on);
+  $('capBtn').classList.toggle('on', on);
+  $('capWarn').classList.toggle('hidden', !/android/i.test(navigator.userAgent));
+  $('capWarn').textContent = T('androidWarningCaption');
+  $('capFinal').style.setProperty('--cap-size', S.capSize + 'px');
+  renderCapText();
+}
+function openCaption(){
+  const from = capLang();
+  $('capFrom').innerHTML = LANGS.map(l => `<option value="${l}" ${l===from?'selected':''}>${DATA.langs[l].flag} ${DATA.langs[l].name}</option>`).join('');
+  const to = capTo || S.lang;
+  $('capTo').innerHTML = LANGS.map(l => `<option value="${l}" ${l===to?'selected':''}>${DATA.langs[l].flag} ${DATA.langs[l].name}</option>`).join('');
+  $('caption').classList.add('show');
+  $('capBtn').classList.add('hidden');
+  renderCaption();
+}
+function closeCaption(){
+  stopCaption();
+  $('caption').classList.remove('show', 'full');
+  $('capBtn').classList.remove('hidden');
+}
+function applyCaptionLabels(){
+  $('capTitle').textContent = T('captionTitle');
+  $('capFromLbl').textContent = T('captionFrom');
+  $('capToLbl').textContent = T('captionTo');
+  $('capClear').textContent = T('captionClear');
+  $('capFull').textContent = T('fullscreen');
+  $('capBtn').textContent = '🎙️ ' + T('captionTitle').replace(/^🎙️\s*/, '');
+}
+
+// ── 화면 전체 적용 ────────────────────────────
+function applyPrefs(){
+  document.body.classList.toggle('text-only', S.version === 'text');
+  document.body.classList.toggle('font-lg', S.font === 'lg');
+}
+function applyAll(){
+  applyPrefs();
+  $('appTitle').textContent = T('header');
+  $('btnSettings').textContent = T('settings');
+  $('btnHelp').textContent = T('helpBtn');
+  $('btnInput').textContent = T('quickInput');
+  $('q').placeholder = T('searchPlaceholder');
+  $('bigRead').textContent = T('speakBtn');
+  applyCaptionLabels();
+  renderLangBar();
+  renderTabs();
+  renderMy();
+  renderSections();
+  renderCaption();
+}
+
+// ── 첫 설정 화면 (언어 + 카드 모양을 한 번에) ──
+function renderSetup(){
+  const lang = setupTmp.lang, ver = setupTmp.version;
+  const sample = DATA.cards[lang][2].items.slice(0, 4);   // 식당 카테고리의 문장 4개로 미리보기
+  const verBox = (v, title) => `
+    <button class="ver ${ver===v?'sel':''}" data-s-ver="${v}">
+      <div class="ver-title">${esc(title)}</div>
+      <div class="prev ${v==='text'?'tp':''}">${sample.map(x => `<div><span class="e">${esc(x.emoji)}</span>${esc(x.text)}</div>`).join('')}</div>
+    </button>`;
+  $('setup').innerHTML = `
+    <h1>${esc(tr('header', lang))}</h1>
+    <p class="intro">${esc(tr('setupIntro', lang))}</p>
+    <div class="setup-sec"><h2>${esc(tr('setupLang', lang))}</h2>
+      <div class="lang-grid">${LANGS.map(l => `<button class="chip-btn ${l===lang?'active':''}" data-s-lang="${l}">${DATA.langs[l].flag} ${DATA.langs[l].name}</button>`).join('')}</div>
+    </div>
+    <div class="setup-sec"><h2>${esc(tr('setupVersion', lang))}</h2>
+      <div class="ver-grid">${verBox('emoji', tr('vEmoji', lang))}${verBox('text', tr('vText', lang))}</div>
+    </div>
+    <button class="start-btn" id="setupStart">${esc(tr('setupStart', lang))}</button>`;
+}
+
+// ── 이벤트 연결 (한 번만) ─────────────────────
+function wire(){
+  $('setup').addEventListener('click', e => {
+    const l = e.target.closest('[data-s-lang]');
+    if (l) { setupTmp.lang = l.dataset.sLang; renderSetup(); return; }
+    const v = e.target.closest('[data-s-ver]');
+    if (v) { setupTmp.version = v.dataset.sVer; renderSetup(); return; }
+    if (e.target.closest('#setupStart')) {
+      S.lang = setupTmp.lang; S.version = setupTmp.version; S.setupDone = true;
+      save();
+      $('setup').classList.remove('show');
+      applyAll();
+    }
+  });
+
+  $('langBar').addEventListener('click', e => {
+    const b = e.target.closest('[data-lang]');
+    if (!b) return;
+    const wasOn = capOn;
+    S.lang = b.dataset.lang; tab = 'all';
+    save();
+    if (!S.captionLang && wasOn) { stopCaption(); startCaption(); }
+    applyAll();
+  });
+
+  $('tabs').addEventListener('click', e => {
+    const b = e.target.closest('[data-tab]');
+    if (!b) return;
+    tab = b.dataset.tab === 'all' ? 'all' : +b.dataset.tab;
+    $('q').value = '';
+    renderTabs(); renderSections();
+  });
+
+  // 카드: 누르면 크게 보기, ⋯ 또는 길게 누르면 메뉴
+  const sec = $('sections');
+  sec.addEventListener('click', e => {
+    if (suppressClick) { suppressClick = false; return; }
+    const m = e.target.closest('[data-more]');
+    if (m) { e.stopPropagation(); openCardMenu(m.dataset.more); return; }
+    const c = e.target.closest('.card');
+    if (c) showCardById(c.dataset.id);
+  });
+  sec.addEventListener('keydown', e => {
+    if (e.key !== 'Enter') return;
+    const c = e.target.closest && e.target.closest('.card');
+    if (c) showCardById(c.dataset.id);
+  });
+  let pressTimer = null;
+  sec.addEventListener('pointerdown', e => {
+    suppressClick = false;
+    const c = e.target.closest('.card');
+    if (!c || e.target.closest('[data-more]')) return;
+    clearTimeout(pressTimer);
+    pressTimer = setTimeout(() => { suppressClick = true; openCardMenu(c.dataset.id); }, 550);
+  });
+  ['pointerup', 'pointerleave', 'pointercancel', 'pointermove'].forEach(ev =>
+    sec.addEventListener(ev, () => clearTimeout(pressTimer)));
+  sec.addEventListener('contextmenu', e => e.preventDefault());
+
+  // 내 카드 / 저장한 문장
+  $('myArea').addEventListener('click', e => {
+    const d1 = e.target.closest('[data-del-my]');
+    if (d1) { S.myCards.splice(+d1.dataset.delMy, 1); save(); renderMy(); return; }
+    const d2 = e.target.closest('[data-del-saved]');
+    if (d2) { S.saved.splice(+d2.dataset.delSaved, 1); save(); renderMy(); return; }
+    const m = e.target.closest('[data-my]');
+    if (m) { const en = S.myCards[+m.dataset.my]; typeof en === 'string' ? showCardById(en) : showCustom(en.emoji, en.text); return; }
+    const s = e.target.closest('[data-saved]');
+    if (s) { const en = S.saved[+s.dataset.saved]; showCustom(en.emoji, en.text); }
+  });
+
+  $('btnInput').addEventListener('click', openInput);
+  $('btnSettings').addEventListener('click', openSettings);
+  $('btnHelp').addEventListener('click', openHelp);
+  $('q').addEventListener('input', () => { tab = 'all'; renderTabs(); renderSections(); });
+
+  // 시트 닫기
+  $('sheetX').addEventListener('click', closeSheet);
+  $('sheet').addEventListener('click', e => { if (e.target.id === 'sheet') closeSheet(); });
+  $('sheetBody').addEventListener('click', e => {
+    const a = e.target.closest('[data-act]');
+    if (a && sheetHandler) sheetHandler(a.dataset.act);
+  });
+
+  // 큰 카드
+  $('bigX').addEventListener('click', closeDisplay);
+  $('display').addEventListener('click', e => { if (e.target.id === 'display') closeDisplay(); });
+  $('bigRead').addEventListener('click', () => cur && speak(cur.text, S.lang));
+  $('trBtns').addEventListener('click', e => {
+    const b = e.target.closest('[data-tr]');
+    if (b) doTranslate(b.dataset.tr);
+  });
+  $('trRead').addEventListener('click', () => curTrans && speak(curTrans.text, curTrans.lang));
+
+  // 자막
+  $('capBtn').addEventListener('click', openCaption);
+  $('capClose').addEventListener('click', closeCaption);
+  $('capMain').addEventListener('click', () => capOn ? stopCaption() : startCaption());
+  $('capClear').addEventListener('click', clearCaption);
+  $('capFull').addEventListener('click', () => {
+    $('caption').classList.toggle('full');
+    $('capFull').textContent = $('caption').classList.contains('full') ? '⤓ ' + T('close') : T('fullscreen');
+  });
+  $('capFrom').addEventListener('change', e => {
+    S.captionLang = e.target.value; save();
+    if (capOn) { stopCaption(); startCaption(); }
+  });
+  $('capTo').addEventListener('change', e => {
+    capTo = e.target.value;
+    clearTimeout(capTimer); translateCaption();
+  });
+  $('capSmaller').addEventListener('click', () => { S.capSize = Math.max(20, S.capSize - 4); save(); renderCaption(); });
+  $('capBigger').addEventListener('click', () => { S.capSize = Math.min(70, S.capSize + 4); save(); renderCaption(); });
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { closeSheet(); closeDisplay(); }
+    if (e.key === 'Enter' && e.target && e.target.id === 'inTxt') { e.preventDefault(); $('sheetBody').querySelector('[data-act="show"]').click(); }
+  });
+}
+
+// ── 시작 ─────────────────────────────────────
+(async function init(){
+  try {
+    const [cards, ui, langs] = await Promise.all(['cards', 'ui', 'langs'].map(n =>
+      fetch('data/' + n + '.json').then(r => { if (!r.ok) throw new Error(n); return r.json(); })));
+    DATA = {cards, ui, langs};
+  } catch (e) {
+    document.body.innerHTML = '<p style="padding:24px;font-size:16px;line-height:1.6">데이터를 불러오지 못했어요. 인터넷에 연결한 뒤 새로고침 해 주세요.</p>';
+    return;
+  }
+  load();
+  wire();
+  applyAll();
+  if (!S.setupDone) {
+    const dl = (navigator.language || 'ko').slice(0, 2).toLowerCase();
+    setupTmp = {lang: LANGS.includes(dl) ? dl : 'ko', version: 'emoji'};
+    renderSetup();
+    $('setup').classList.add('show');
+  }
+})();
+</script>
+</body>
+</html>

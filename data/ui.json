@@ -1,0 +1,1227 @@
+{
+ "ko": {
+  "header": "🤟 의사소통 카드",
+  "changeVersion": "버전 변경",
+  "fontLabel": "🔤 글씨",
+  "fontSm": "작게",
+  "fontLg": "크게",
+  "voiceLabel": "🔊 음성",
+  "voiceOn": "켜기",
+  "voiceOff": "끄기",
+  "langLabel": "🌐 언어",
+  "quickInput": "✏️ 직접 입력해서 보여주기",
+  "captionBtn": "🎙️ 상대방 말 실시간 자막으로 보기",
+  "searchPlaceholder": "🔍 카드 검색...",
+  "tabAll": "전체",
+  "captionTitle": "🎙️ 실시간 자막",
+  "captionWait": "대기 중",
+  "captionListening": "듣는 중...",
+  "captionStart": "🎙️ 듣기 시작",
+  "captionStop": "⏹️ 멈추기",
+  "captionClear": "🗑️ 지우기",
+  "captionPlaceholder": "상대방의 말이 여기에 자막으로 나타납니다",
+  "inputTitle": "✏️ 직접 입력해서 보여주기",
+  "inputPlaceholder": "전하고 싶은 말을 입력하세요...",
+  "btnShow": "📢 보여주기",
+  "btnSave": "💾 저장",
+  "savedTitle": "💾 저장한 카드",
+  "favoriteTitle": "⭐ 자주 쓰는 카드",
+  "favoriteAdd": "⭐ 자주 쓰는 카드에 추가",
+  "favoriteAdded": "⭐ 자주 쓰는 카드에 추가됐어요!",
+  "favoriteAlready": "이미 자주 쓰는 카드에 있어요!",
+  "speakAgain": "🔊 다시 듣기",
+  "translateLabel": "🌐 다른 언어로 보기",
+  "translateHint": "번역 중...",
+  "speakTranslation": "🔊 듣기",
+  "captionTranslateHint": "🌐 자막 번역",
+  "welcomeTitle": "의사소통 카드에\n오신 걸 환영해요!",
+  "welcomeSubtitle": "이 앱은 <strong>청각장애인의 의사소통</strong>을<br>돕기 위해 만들었어요.",
+  "startBtn": "시작하기 🤟",
+  "closeBtn": "✕ 닫기",
+  "features": [
+   [
+    "📋",
+    "카드 선택",
+    "상황별 카드로 소통하세요"
+   ],
+   [
+    "✏️",
+    "직접 입력",
+    "하고 싶은 말을 직접 써서 보여주세요"
+   ],
+   [
+    "⭐",
+    "자주 쓰는 카드 저장",
+    "카드를 길게 눌러 즐겨찾기에 저장하세요"
+   ],
+   [
+    "🎙️",
+    "실시간 자막",
+    "오른쪽 하단 🎙️ 버튼을 누르면 상대방 말을 자막으로 확인할 수 있어요"
+   ]
+  ],
+  "detailFeatures": [
+   [
+    "📋",
+    "카드 선택",
+    "상황별 카드를 눌러 상대방에게 보여주세요. 카드를 길게 누르면 숨기기·즐겨찾기 옵션이 나와요"
+   ],
+   [
+    "✏️",
+    "직접 입력",
+    "상단 입력 버튼으로 하고 싶은 말을 직접 써서 보여주세요. 자주 쓰는 문장은 저장할 수 있어요"
+   ],
+   [
+    "⭐",
+    "자주 쓰는 카드 저장",
+    "카드를 길게 눌러 즐겨찾기에 추가하면 검색창 바로 아래에서 빠르게 사용할 수 있어요"
+   ],
+   [
+    "🔍",
+    "카드 검색",
+    "찾고 싶은 카드를 검색창에 입력하면 빠르게 찾을 수 있어요"
+   ],
+   [
+    "🌐",
+    "언어 변경 · 번역",
+    "상단에서 언어를 선택하면 카드가 해당 언어로 바뀌어요. 카드를 누르면 다른 언어로 번역해서 보여줄 수 있어요"
+   ],
+   [
+    "🎙️",
+    "실시간 자막",
+    "오른쪽 하단 🎙️ 버튼을 누르면 상대방 말을 자막으로 바로 확인할 수 있어요. 전체화면에서는 다른 언어로 번역도 가능해요"
+   ],
+   [
+    "📲",
+    "앱처럼 사용하기",
+    "브라우저 메뉴에서 홈 화면에 추가를 선택하면 앱처럼 바로 실행할 수 있어요"
+   ]
+  ],
+  "warningText": "실시간 자막 번역은 무료 서비스를 사용하여 번역 품질이 낮을 수 있어요. 참고용으로만 활용해 주세요.",
+  "feedbackText": "💌 의견이나 피드백이 있으시면 메일 주세요 · haen0924@gmail.com",
+  "popupFeedback": "💌 의견 · 피드백 보내기",
+  "helpBtn": "❓ 사용법",
+  "fullscreen": "⛶ 전체화면",
+  "miniClear": "🗑️ 지우기",
+  "fontSize": "🔤 글자 크기",
+  "androidWarningCaption": "⚠️ 안드로이드에서는 자막이 불안정할 수 있어요.",
+  "androidWarningPopup": "📱 안드로이드에서는 실시간 자막이 불안정할 수 있어요.",
+  "versionTitle": "🤟 버전을 선택해 주세요",
+  "versionSub": "언제든지 헤더의 버튼으로 바꿀 수 있어요",
+  "vEmoji": "😊 이모지 있는 버전",
+  "vText": "📝 이모지 없는 버전",
+  "vSelectBtn": "선택",
+  "setupTitle": "처음 설정",
+  "setupLang": "언어",
+  "setupVersion": "카드 모양",
+  "setupIntro": "상대방에게 문장 카드를 보여주는 앱이에요. 카드를 누르면 크게 보여줘요.",
+  "setupStart": "시작하기 🤟",
+  "myCards": "⭐ 내 카드",
+  "emptyMy": "카드를 길게 누르거나 ⋯ 버튼을 눌러 추가하세요",
+  "emptySaved": "직접 입력해서 저장한 문장이 여기에 나타나요",
+  "captionFrom": "상대방 말 언어",
+  "captionTo": "번역",
+  "settings": "⚙️ 설정",
+  "settingsFont": "글씨 크기",
+  "settingsVoice": "자동 읽기",
+  "settingsVersion": "카드 모양",
+  "hiddenRestore": "숨긴 카드 복원",
+  "hiddenTitle": "숨긴 카드",
+  "noHidden": "숨긴 카드가 없어요",
+  "restore": "복원",
+  "optShow": "👁️ 크게 보여주기",
+  "optFav": "⭐ 내 카드에 추가",
+  "optUnfav": "⭐ 내 카드에서 빼기",
+  "optHide": "🗑️ 이 카드 숨기기",
+  "optDelete": "🗑️ 삭제",
+  "hiddenToast": "카드를 숨겼어요",
+  "undo": "↩️ 되돌리기",
+  "added": "⭐ 내 카드에 추가했어요",
+  "removed": "내 카드에서 뺐어요",
+  "errTranslate": "번역에 실패했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.",
+  "errStt": "이 브라우저는 음성 인식을 지원하지 않아요. 크롬을 사용해 주세요.",
+  "errMic": "마이크 권한을 허용해 주세요.",
+  "needText": "전하고 싶은 말을 입력해 주세요",
+  "close": "닫기",
+  "speakBtn": "🔊 읽기",
+  "translateTo": "다른 언어로 보기",
+  "helpTitle": "사용법",
+  "helpItems": [
+   [
+    "📋",
+    "카드 누르기",
+    "카드를 누르면 상대에게 크게 보여줘요"
+   ],
+   [
+    "⋯",
+    "카드 메뉴",
+    "카드의 ⋯ 버튼(또는 길게 누르기)으로 내 카드 추가나 숨기기를 해요"
+   ],
+   [
+    "⭐",
+    "내 카드",
+    "자주 쓰는 카드는 검색창 아래 ⭐ 내 카드에 모여요"
+   ],
+   [
+    "✏️",
+    "직접 입력",
+    "원하는 말을 직접 써서 보여주고, 저장해 두면 다음에도 쓸 수 있어요"
+   ],
+   [
+    "🎙️",
+    "상대방 말 자막",
+    "아래 🎙️ 버튼으로 상대방 말을 글자로 봐요. 상대방 말 언어를 고를 수 있어요"
+   ]
+  ]
+ },
+ "en": {
+  "header": "🤟 Quick Communication Cards",
+  "changeVersion": "Change Version",
+  "fontLabel": "🔤 Font",
+  "fontSm": "Small",
+  "fontLg": "Large",
+  "voiceLabel": "🔊 Voice",
+  "voiceOn": "On",
+  "voiceOff": "Off",
+  "langLabel": "🌐 Language",
+  "quickInput": "✏️ Type & Show",
+  "captionBtn": "🎙️ Live Captions",
+  "searchPlaceholder": "🔍 Search cards...",
+  "tabAll": "All",
+  "captionTitle": "🎙️ Live Captions",
+  "captionWait": "Standby",
+  "captionListening": "Listening...",
+  "captionStart": "🎙️ Start Listening",
+  "captionStop": "⏹️ Stop",
+  "captionClear": "🗑️ Clear",
+  "captionPlaceholder": "The other person's speech will appear here",
+  "inputTitle": "✏️ Type & Show",
+  "inputPlaceholder": "Type what you want to say...",
+  "btnShow": "📢 Show",
+  "btnSave": "💾 Save",
+  "savedTitle": "💾 Saved Cards",
+  "favoriteTitle": "⭐ Favorites",
+  "favoriteAdd": "⭐ Add to Favorites",
+  "favoriteAdded": "⭐ Added to Favorites!",
+  "favoriteAlready": "Already in Favorites!",
+  "speakAgain": "🔊 Hear Again",
+  "translateLabel": "🌐 View in Other Languages",
+  "translateHint": "Translating...",
+  "speakTranslation": "🔊 Listen",
+  "captionTranslateHint": "🌐 Translate Caption",
+  "welcomeTitle": "Welcome to\nCommunication Cards!",
+  "welcomeSubtitle": "This app was created to help<br><strong>people with hearing impairments</strong> communicate.",
+  "startBtn": "Get Started 🤟",
+  "closeBtn": "✕ Close",
+  "features": [
+   [
+    "📋",
+    "Select a Card",
+    "Communicate using situation-based cards"
+   ],
+   [
+    "✏️",
+    "Type & Show",
+    "Type what you want to say and show it"
+   ],
+   [
+    "⭐",
+    "Save Favorites",
+    "Long-press a card to save it to favorites"
+   ],
+   [
+    "🎙️",
+    "Live Captions",
+    "Tap the 🎙️ button at the bottom right to see live captions"
+   ]
+  ],
+  "detailFeatures": [
+   [
+    "📋",
+    "Select a Card",
+    "Tap a card to show it. Long-press for hide/favorite options"
+   ],
+   [
+    "✏️",
+    "Type & Show",
+    "Use the input button at the top. Frequently used phrases can be saved"
+   ],
+   [
+    "⭐",
+    "Save Favorites",
+    "Long-press a card to add it to favorites for quick access below the search bar"
+   ],
+   [
+    "🔍",
+    "Search Cards",
+    "Type in the search bar to quickly find the card you need"
+   ],
+   [
+    "🌐",
+    "Language & Translation",
+    "Select a language at the top to switch all cards. Tap a card to translate it"
+   ],
+   [
+    "🎙️",
+    "Live Captions",
+    "Tap the 🎙️ button at the bottom right. Fullscreen mode also supports translation"
+   ],
+   [
+    "📲",
+    "Use Like an App",
+    "Select Add to Home Screen in your browser menu"
+   ]
+  ],
+  "warningText": "Live caption translation uses a free service and may be inaccurate. Please use it for reference only.",
+  "feedbackText": "💌 Have feedback? Send us an email · haen0924@gmail.com",
+  "popupFeedback": "💌 Send feedback",
+  "helpBtn": "❓ Help",
+  "fullscreen": "⛶ Fullscreen",
+  "miniClear": "🗑️ Clear",
+  "fontSize": "🔤 Font Size",
+  "androidWarningCaption": "⚠️ Captions may be unstable on Android.",
+  "androidWarningPopup": "📱 Live captions may be unstable on Android.",
+  "versionTitle": "🤟 Choose a Version",
+  "versionSub": "You can change it anytime from the header",
+  "vEmoji": "😊 With Emojis",
+  "vText": "📝 Text Only",
+  "vSelectBtn": "Select",
+  "setupTitle": "First setup",
+  "setupLang": "Language",
+  "setupVersion": "Card style",
+  "setupIntro": "An app to show sentence cards to the other person. Tap a card to show it in large text.",
+  "setupStart": "Get started 🤟",
+  "myCards": "⭐ My Cards",
+  "emptyMy": "Long-press a card or tap ⋯ to add it here",
+  "emptySaved": "Sentences you type and save appear here",
+  "captionFrom": "Other person's language",
+  "captionTo": "Translate to",
+  "settings": "⚙️ Settings",
+  "settingsFont": "Text size",
+  "settingsVoice": "Auto read aloud",
+  "settingsVersion": "Card style",
+  "hiddenRestore": "Restore hidden cards",
+  "hiddenTitle": "Hidden cards",
+  "noHidden": "No hidden cards",
+  "restore": "Restore",
+  "optShow": "👁️ Show large",
+  "optFav": "⭐ Add to My Cards",
+  "optUnfav": "⭐ Remove from My Cards",
+  "optHide": "🗑️ Hide this card",
+  "optDelete": "🗑️ Delete",
+  "hiddenToast": "Card hidden",
+  "undo": "↩️ Undo",
+  "added": "⭐ Added to My Cards",
+  "removed": "Removed from My Cards",
+  "errTranslate": "Translation failed. Check your connection and try again.",
+  "errStt": "This browser does not support speech recognition. Please use Chrome.",
+  "errMic": "Please allow microphone access.",
+  "needText": "Please type what you want to say",
+  "close": "Close",
+  "speakBtn": "🔊 Read aloud",
+  "translateTo": "View in other languages",
+  "helpTitle": "How to use",
+  "helpItems": [
+   [
+    "📋",
+    "Tap a card",
+    "Tap a card to show it in large text"
+   ],
+   [
+    "⋯",
+    "Card menu",
+    "Tap ⋯ on a card (or long-press) to add to My Cards or hide it"
+   ],
+   [
+    "⭐",
+    "My Cards",
+    "Your frequent cards gather under My Cards, below the search bar"
+   ],
+   [
+    "✏️",
+    "Type & show",
+    "Type your own message to show it, and save it to reuse later"
+   ],
+   [
+    "🎙️",
+    "Live captions",
+    "Tap 🎙️ at the bottom to read the other person's speech. You can choose their language"
+   ]
+  ]
+ },
+ "ja": {
+  "header": "🤟 コミュニケーションカード",
+  "changeVersion": "バージョン変更",
+  "fontLabel": "🔤 文字",
+  "fontSm": "小",
+  "fontLg": "大",
+  "voiceLabel": "🔊 音声",
+  "voiceOn": "オン",
+  "voiceOff": "オフ",
+  "langLabel": "🌐 言語",
+  "quickInput": "✏️ 直接入力して表示",
+  "captionBtn": "🎙️ リアルタイム字幕",
+  "searchPlaceholder": "🔍 カードを検索...",
+  "tabAll": "すべて",
+  "captionTitle": "🎙️ リアルタイム字幕",
+  "captionWait": "待機中",
+  "captionListening": "聞いています...",
+  "captionStart": "🎙️ 聞き始める",
+  "captionStop": "⏹️ 止める",
+  "captionClear": "🗑️ クリア",
+  "captionPlaceholder": "相手の発言がここに字幕として表示されます",
+  "inputTitle": "✏️ 直接入力して表示",
+  "inputPlaceholder": "伝えたいことを入力してください...",
+  "btnShow": "📢 表示",
+  "btnSave": "💾 保存",
+  "savedTitle": "💾 保存したカード",
+  "favoriteTitle": "⭐ よく使うカード",
+  "favoriteAdd": "⭐ よく使うカードに追加",
+  "favoriteAdded": "⭐ よく使うカードに追加しました！",
+  "favoriteAlready": "すでによく使うカードにあります！",
+  "speakAgain": "🔊 もう一度聞く",
+  "translateLabel": "🌐 他の言語で見る",
+  "translateHint": "翻訳中...",
+  "speakTranslation": "🔊 聞く",
+  "captionTranslateHint": "🌐 字幕翻訳",
+  "welcomeTitle": "コミュニケーションカードへ\nようこそ！",
+  "welcomeSubtitle": "このアプリは<strong>聴覚障害者のコミュニケーション</strong>を<br>サポートするために作られました。",
+  "startBtn": "はじめる 🤟",
+  "closeBtn": "✕ 閉じる",
+  "features": [
+   [
+    "📋",
+    "カードを選ぶ",
+    "状況別カードでコミュニケーション"
+   ],
+   [
+    "✏️",
+    "直接入力",
+    "伝えたいことを入力して見せましょう"
+   ],
+   [
+    "⭐",
+    "よく使うカードを保存",
+    "カードを長押しでお気に入りに保存"
+   ],
+   [
+    "🎙️",
+    "リアルタイム字幕",
+    "右下の🎙️ボタンで相手の言葉を字幕で確認"
+   ]
+  ],
+  "detailFeatures": [
+   [
+    "📋",
+    "カードを選ぶ",
+    "カードをタップして相手に見せましょう。長押しで非表示・お気に入りオプションが表示されます"
+   ],
+   [
+    "✏️",
+    "直接入力",
+    "上部の入力ボタンで伝えたいことを入力できます。よく使う文は保存できます"
+   ],
+   [
+    "⭐",
+    "よく使うカードを保存",
+    "カードを長押しでお気に入りに追加すると、検索バーのすぐ下から素早くアクセスできます"
+   ],
+   [
+    "🔍",
+    "カードを検索",
+    "検索バーに入力して必要なカードを素早く見つけられます"
+   ],
+   [
+    "🌐",
+    "言語変更・翻訳",
+    "上部で言語を選ぶとカードが切り替わります。カードをタップすると他の言語に翻訳できます"
+   ],
+   [
+    "🎙️",
+    "リアルタイム字幕",
+    "右下の🎙️ボタンで字幕を確認できます。全画面では翻訳も可能です"
+   ],
+   [
+    "📲",
+    "アプリのように使う",
+    "ブラウザメニューのホーム画面に追加でアプリのように起動できます"
+   ]
+  ],
+  "warningText": "リアルタイム字幕の翻訳は無料サービスを使用しており、翻訳品質が低い場合があります。参考程度にご利用ください。",
+  "feedbackText": "💌 ご意見・ご感想はメールでどうぞ · haen0924@gmail.com",
+  "popupFeedback": "💌 フィードバックを送る",
+  "helpBtn": "❓ 使い方",
+  "fullscreen": "⛶ 全画面",
+  "miniClear": "🗑️ クリア",
+  "fontSize": "🔤 文字サイズ",
+  "androidWarningCaption": "⚠️ Androidでは字幕が不安定になる場合があります。",
+  "androidWarningPopup": "📱 Androidではリアルタイム字幕が不安定になる場合があります。",
+  "versionTitle": "🤟 バージョンを選んでください",
+  "versionSub": "いつでもヘッダーのボタンで変更できます",
+  "vEmoji": "😊 絵文字あり",
+  "vText": "📝 テキストのみ",
+  "vSelectBtn": "選択",
+  "setupTitle": "初期設定",
+  "setupLang": "言語",
+  "setupVersion": "カードの表示",
+  "setupIntro": "相手にカードを見せるためのアプリです。カードをタップすると大きく表示されます。",
+  "setupStart": "はじめる 🤟",
+  "myCards": "⭐ マイカード",
+  "emptyMy": "カードを長押しか ⋯ ボタンで追加できます",
+  "emptySaved": "入力して保存した文がここに表示されます",
+  "captionFrom": "相手の話す言語",
+  "captionTo": "翻訳先",
+  "settings": "⚙️ 設定",
+  "settingsFont": "文字の大きさ",
+  "settingsVoice": "自動で読み上げ",
+  "settingsVersion": "カードの表示",
+  "hiddenRestore": "非表示のカードを戻す",
+  "hiddenTitle": "非表示のカード",
+  "noHidden": "非表示のカードはありません",
+  "restore": "戻す",
+  "optShow": "👁️ 大きく表示",
+  "optFav": "⭐ マイカードに追加",
+  "optUnfav": "⭐ マイカードから外す",
+  "optHide": "🗑️ このカードを隠す",
+  "optDelete": "🗑️ 削除",
+  "hiddenToast": "カードを隠しました",
+  "undo": "↩️ 元に戻す",
+  "added": "⭐ マイカードに追加しました",
+  "removed": "マイカードから外しました",
+  "errTranslate": "翻訳に失敗しました。通信環境を確認して、もう一度押してください。",
+  "errStt": "このブラウザは音声認識に対応していません。Chromeを使ってください。",
+  "errMic": "マイクの使用を許可してください。",
+  "needText": "伝えたい言葉を入力してください",
+  "close": "閉じる",
+  "speakBtn": "🔊 読み上げ",
+  "translateTo": "他の言語で見る",
+  "helpTitle": "使い方",
+  "helpItems": [
+   [
+    "📋",
+    "カードをタップ",
+    "カードをタップすると相手に大きく表示されます"
+   ],
+   [
+    "⋯",
+    "カードメニュー",
+    "⋯ボタン（または長押し）でマイカード追加や非表示ができます"
+   ],
+   [
+    "⭐",
+    "マイカード",
+    "よく使うカードは検索欄の下のマイカードにまとまります"
+   ],
+   [
+    "✏️",
+    "直接入力",
+    "伝えたい言葉を入力して表示できます。保存すれば次回も使えます"
+   ],
+   [
+    "🎙️",
+    "リアルタイム字幕",
+    "下の🎙️ボタンで相手の話を字幕で見られます。相手の言語も選べます"
+   ]
+  ]
+ },
+ "es": {
+  "header": "🤟 Tarjetas de Comunicación",
+  "changeVersion": "Cambiar versión",
+  "fontLabel": "🔤 Fuente",
+  "fontSm": "Pequeña",
+  "fontLg": "Grande",
+  "voiceLabel": "🔊 Voz",
+  "voiceOn": "Activar",
+  "voiceOff": "Desactivar",
+  "langLabel": "🌐 Idioma",
+  "quickInput": "✏️ Escribir y mostrar",
+  "captionBtn": "🎙️ Subtítulos en vivo",
+  "searchPlaceholder": "🔍 Buscar tarjetas...",
+  "tabAll": "Todo",
+  "captionTitle": "🎙️ Subtítulos en vivo",
+  "captionWait": "En espera",
+  "captionListening": "Escuchando...",
+  "captionStart": "🎙️ Empezar",
+  "captionStop": "⏹️ Detener",
+  "captionClear": "🗑️ Limpiar",
+  "captionPlaceholder": "El habla aparecerá aquí como subtítulos",
+  "inputTitle": "✏️ Escribir y mostrar",
+  "inputPlaceholder": "Escribe lo que quieres decir...",
+  "btnShow": "📢 Mostrar",
+  "btnSave": "💾 Guardar",
+  "savedTitle": "💾 Tarjetas guardadas",
+  "speakAgain": "🔊 Escuchar de nuevo",
+  "translateLabel": "🌐 Ver en otros idiomas",
+  "translateHint": "Traduciendo...",
+  "speakTranslation": "🔊 Escuchar",
+  "captionTranslateHint": "🌐 Traducir subtítulos",
+  "welcomeTitle": "¡Bienvenido a\nTarjetas de Comunicación!",
+  "welcomeSubtitle": "Esta app fue creada para ayudar a<br><strong>personas con discapacidad auditiva</strong> a comunicarse.",
+  "startBtn": "Comenzar 🤟",
+  "closeBtn": "✕ Cerrar",
+  "features": [
+   [
+    "📋",
+    "Seleccionar tarjeta",
+    "Comuníquese con tarjetas por situación"
+   ],
+   [
+    "✏️",
+    "Escribir y mostrar",
+    "Escriba lo que quiere decir y muéstrelo"
+   ],
+   [
+    "⭐",
+    "Guardar favoritos",
+    "Mantenga presionada una tarjeta para guardarla"
+   ],
+   [
+    "🎙️",
+    "Subtítulos en vivo",
+    "Toque el botón 🎙️ abajo a la derecha"
+   ]
+  ],
+  "detailFeatures": [
+   [
+    "📋",
+    "Seleccionar tarjeta",
+    "Toque una tarjeta para mostrarla. Mantenga presionada para ocultar/favoritos"
+   ],
+   [
+    "✏️",
+    "Escribir y mostrar",
+    "Use el botón de entrada superior. Las frases frecuentes se pueden guardar"
+   ],
+   [
+    "⭐",
+    "Guardar favoritos",
+    "Mantenga presionada una tarjeta para agregarla a favoritos"
+   ],
+   [
+    "🔍",
+    "Buscar tarjetas",
+    "Escriba en la barra de búsqueda para encontrar la tarjeta que necesita"
+   ],
+   [
+    "🌐",
+    "Idioma y traducción",
+    "Seleccione un idioma arriba para cambiar las tarjetas. Toque una tarjeta para traducirla"
+   ],
+   [
+    "🎙️",
+    "Subtítulos en vivo",
+    "Toque el botón 🎙️ abajo a la derecha. En pantalla completa también puede traducir"
+   ],
+   [
+    "📲",
+    "Usar como app",
+    "Seleccione Agregar a inicio en el menú del navegador"
+   ]
+  ],
+  "warningText": "La traducción de subtítulos usa un servicio gratuito y puede ser imprecisa. Úsela solo como referencia.",
+  "feedbackText": "💌 ¿Tienes comentarios? Envíanos un correo · haen0924@gmail.com",
+  "popupFeedback": "💌 Enviar comentarios",
+  "helpBtn": "❓ Ayuda",
+  "fullscreen": "⛶ Pantalla completa",
+  "miniClear": "🗑️ Limpiar",
+  "fontSize": "🔤 Tamaño de fuente",
+  "androidWarningCaption": "⚠️ Los subtítulos pueden ser inestables en Android.",
+  "androidWarningPopup": "📱 Los subtítulos en vivo pueden ser inestables en Android.",
+  "favoriteTitle": "⭐ Tarjetas favoritas",
+  "favoriteAdd": "⭐ Añadir a favoritos",
+  "favoriteAdded": "⭐ ¡Añadido a favoritos!",
+  "favoriteAlready": "¡Ya está en favoritos!",
+  "versionTitle": "🤟 Elige una versión",
+  "versionSub": "Puedes cambiarlo desde el encabezado",
+  "vEmoji": "😊 Con emojis",
+  "vText": "📝 Solo texto",
+  "vSelectBtn": "Seleccionar",
+  "setupTitle": "Configuración inicial",
+  "setupLang": "Idioma",
+  "setupVersion": "Estilo de tarjetas",
+  "setupIntro": "Una app para mostrar tarjetas de frases a la otra persona. Toque una tarjeta para verla en grande.",
+  "setupStart": "Comenzar 🤟",
+  "myCards": "⭐ Mis tarjetas",
+  "emptyMy": "Mantenga pulsada una tarjeta o toque ⋯ para añadirla",
+  "emptySaved": "Las frases escritas que guarde aparecerán aquí",
+  "captionFrom": "Idioma de la otra persona",
+  "captionTo": "Traducir a",
+  "settings": "⚙️ Ajustes",
+  "settingsFont": "Tamaño de letra",
+  "settingsVoice": "Leer en voz alta automáticamente",
+  "settingsVersion": "Estilo de tarjetas",
+  "hiddenRestore": "Restaurar tarjetas ocultas",
+  "hiddenTitle": "Tarjetas ocultas",
+  "noHidden": "No hay tarjetas ocultas",
+  "restore": "Restaurar",
+  "optShow": "👁️ Mostrar en grande",
+  "optFav": "⭐ Añadir a Mis tarjetas",
+  "optUnfav": "⭐ Quitar de Mis tarjetas",
+  "optHide": "🗑️ Ocultar esta tarjeta",
+  "optDelete": "🗑️ Eliminar",
+  "hiddenToast": "Tarjeta oculta",
+  "undo": "↩️ Deshacer",
+  "added": "⭐ Añadida a Mis tarjetas",
+  "removed": "Quitada de Mis tarjetas",
+  "errTranslate": "No se pudo traducir. Revise la conexión e inténtelo de nuevo.",
+  "errStt": "Este navegador no admite reconocimiento de voz. Use Chrome.",
+  "errMic": "Permita el acceso al micrófono.",
+  "needText": "Escriba lo que quiere decir",
+  "close": "Cerrar",
+  "speakBtn": "🔊 Escuchar",
+  "translateTo": "Ver en otros idiomas",
+  "helpTitle": "Cómo usar",
+  "helpItems": [
+   [
+    "📋",
+    "Toque una tarjeta",
+    "Toque una tarjeta para mostrarla en grande"
+   ],
+   [
+    "⋯",
+    "Menú de la tarjeta",
+    "Toque ⋯ en una tarjeta (o manténgala pulsada) para añadirla u ocultarla"
+   ],
+   [
+    "⭐",
+    "Mis tarjetas",
+    "Sus tarjetas frecuentes aparecen en Mis tarjetas, bajo la búsqueda"
+   ],
+   [
+    "✏️",
+    "Escribir y mostrar",
+    "Escriba su mensaje para mostrarlo y guárdelo para usarlo luego"
+   ],
+   [
+    "🎙️",
+    "Subtítulos en vivo",
+    "Toque 🎙️ abajo para leer lo que dice la otra persona. Puede elegir su idioma"
+   ]
+  ]
+ },
+ "fr": {
+  "header": "🤟 Cartes de Communication",
+  "changeVersion": "Changer de version",
+  "fontLabel": "🔤 Police",
+  "fontSm": "Petite",
+  "fontLg": "Grande",
+  "voiceLabel": "🔊 Voix",
+  "voiceOn": "Activer",
+  "voiceOff": "Désactiver",
+  "langLabel": "🌐 Langue",
+  "quickInput": "✏️ Saisir et afficher",
+  "captionBtn": "🎙️ Sous-titres en direct",
+  "searchPlaceholder": "🔍 Rechercher...",
+  "tabAll": "Tout",
+  "captionTitle": "🎙️ Sous-titres en direct",
+  "captionWait": "En attente",
+  "captionListening": "En écoute...",
+  "captionStart": "🎙️ Commencer",
+  "captionStop": "⏹️ Arrêter",
+  "captionClear": "🗑️ Effacer",
+  "captionPlaceholder": "La parole apparaîtra ici en sous-titres",
+  "inputTitle": "✏️ Saisir et afficher",
+  "inputPlaceholder": "Tapez ce que vous voulez dire...",
+  "btnShow": "📢 Afficher",
+  "btnSave": "💾 Sauvegarder",
+  "savedTitle": "💾 Cartes sauvegardées",
+  "speakAgain": "🔊 Réécouter",
+  "translateLabel": "🌐 Voir dans d'autres langues",
+  "translateHint": "Traduction...",
+  "speakTranslation": "🔊 Écouter",
+  "captionTranslateHint": "🌐 Traduire les sous-titres",
+  "welcomeTitle": "Bienvenue dans\nCartes de Communication !",
+  "welcomeSubtitle": "Cette app a été créée pour aider<br><strong>les personnes malentendantes</strong> à communiquer.",
+  "startBtn": "Commencer 🤟",
+  "closeBtn": "✕ Fermer",
+  "features": [
+   [
+    "📋",
+    "Choisir une carte",
+    "Communiquez avec des cartes par situation"
+   ],
+   [
+    "✏️",
+    "Saisir et afficher",
+    "Tapez ce que vous voulez dire et montrez-le"
+   ],
+   [
+    "⭐",
+    "Sauvegarder les favoris",
+    "Appuyez longuement sur une carte pour la sauvegarder"
+   ],
+   [
+    "🎙️",
+    "Sous-titres en direct",
+    "Appuyez sur le bouton 🎙️ en bas à droite"
+   ]
+  ],
+  "detailFeatures": [
+   [
+    "📋",
+    "Choisir une carte",
+    "Appuyez sur une carte pour la montrer. Appui long pour masquer/favoris"
+   ],
+   [
+    "✏️",
+    "Saisir et afficher",
+    "Utilisez le bouton de saisie en haut. Les phrases fréquentes peuvent être sauvegardées"
+   ],
+   [
+    "⭐",
+    "Sauvegarder les favoris",
+    "Appui long sur une carte pour l'ajouter aux favoris"
+   ],
+   [
+    "🔍",
+    "Rechercher des cartes",
+    "Tapez dans la barre de recherche pour trouver la carte souhaitée"
+   ],
+   [
+    "🌐",
+    "Langue et traduction",
+    "Sélectionnez une langue en haut. Appuyez sur une carte pour la traduire"
+   ],
+   [
+    "🎙️",
+    "Sous-titres en direct",
+    "Appuyez sur le bouton 🎙️ en bas à droite. En plein écran, la traduction est aussi disponible"
+   ],
+   [
+    "📲",
+    "Utiliser comme une app",
+    "Sélectionnez Ajouter à l'écran d'accueil dans le menu du navigateur"
+   ]
+  ],
+  "warningText": "La traduction des sous-titres utilise un service gratuit et peut être imprécise. Utilisez-la uniquement à titre indicatif.",
+  "feedbackText": "💌 Des commentaires ? Envoyez-nous un e-mail · haen0924@gmail.com",
+  "popupFeedback": "💌 Envoyer un retour",
+  "helpBtn": "❓ Aide",
+  "fullscreen": "⛶ Plein écran",
+  "miniClear": "🗑️ Effacer",
+  "fontSize": "🔤 Taille de police",
+  "androidWarningCaption": "⚠️ Les sous-titres peuvent être instables sur Android.",
+  "androidWarningPopup": "📱 Les sous-titres en direct peuvent être instables sur Android.",
+  "favoriteTitle": "⭐ Cartes favorites",
+  "favoriteAdd": "⭐ Ajouter aux favoris",
+  "favoriteAdded": "⭐ Ajouté aux favoris !",
+  "favoriteAlready": "Déjà dans les favoris !",
+  "versionTitle": "🤟 Choisissez une version",
+  "versionSub": "Vous pouvez le changer depuis l'en-tête",
+  "vEmoji": "😊 Avec emojis",
+  "vText": "📝 Texte seulement",
+  "vSelectBtn": "Sélectionner",
+  "setupTitle": "Première configuration",
+  "setupLang": "Langue",
+  "setupVersion": "Style des cartes",
+  "setupIntro": "Une app pour montrer des cartes de phrases à l'autre personne. Touchez une carte pour l'afficher en grand.",
+  "setupStart": "Commencer 🤟",
+  "myCards": "⭐ Mes cartes",
+  "emptyMy": "Appuyez longuement sur une carte ou touchez ⋯ pour l'ajouter",
+  "emptySaved": "Les phrases saisies et enregistrées apparaîtront ici",
+  "captionFrom": "Langue de l'autre personne",
+  "captionTo": "Traduire en",
+  "settings": "⚙️ Réglages",
+  "settingsFont": "Taille du texte",
+  "settingsVoice": "Lecture vocale automatique",
+  "settingsVersion": "Style des cartes",
+  "hiddenRestore": "Restaurer les cartes masquées",
+  "hiddenTitle": "Cartes masquées",
+  "noHidden": "Aucune carte masquée",
+  "restore": "Restaurer",
+  "optShow": "👁️ Afficher en grand",
+  "optFav": "⭐ Ajouter à Mes cartes",
+  "optUnfav": "⭐ Retirer de Mes cartes",
+  "optHide": "🗑️ Masquer cette carte",
+  "optDelete": "🗑️ Supprimer",
+  "hiddenToast": "Carte masquée",
+  "undo": "↩️ Annuler",
+  "added": "⭐ Ajoutée à Mes cartes",
+  "removed": "Retirée de Mes cartes",
+  "errTranslate": "Échec de la traduction. Vérifiez la connexion et réessayez.",
+  "errStt": "Ce navigateur ne prend pas en charge la reconnaissance vocale. Utilisez Chrome.",
+  "errMic": "Autorisez l'accès au micro.",
+  "needText": "Saisissez ce que vous voulez dire",
+  "close": "Fermer",
+  "speakBtn": "🔊 Écouter",
+  "translateTo": "Voir dans d'autres langues",
+  "helpTitle": "Mode d'emploi",
+  "helpItems": [
+   [
+    "📋",
+    "Touchez une carte",
+    "Touchez une carte pour l'afficher en grand"
+   ],
+   [
+    "⋯",
+    "Menu de la carte",
+    "Touchez ⋯ sur une carte (ou appui long) pour l'ajouter ou la masquer"
+   ],
+   [
+    "⭐",
+    "Mes cartes",
+    "Vos cartes fréquentes se trouvent dans Mes cartes, sous la recherche"
+   ],
+   [
+    "✏️",
+    "Saisir et afficher",
+    "Saisissez votre message pour l'afficher et enregistrez-le pour plus tard"
+   ],
+   [
+    "🎙️",
+    "Sous-titres en direct",
+    "Touchez 🎙️ en bas pour lire ce que dit l'autre personne. Choisissez sa langue"
+   ]
+  ]
+ },
+ "de": {
+  "header": "🤟 Kommunikationskarten",
+  "changeVersion": "Version ändern",
+  "fontLabel": "🔤 Schrift",
+  "fontSm": "Klein",
+  "fontLg": "Groß",
+  "voiceLabel": "🔊 Stimme",
+  "voiceOn": "Ein",
+  "voiceOff": "Aus",
+  "langLabel": "🌐 Sprache",
+  "quickInput": "✏️ Eingeben und anzeigen",
+  "captionBtn": "🎙️ Live-Untertitel",
+  "searchPlaceholder": "🔍 Karten suchen...",
+  "tabAll": "Alle",
+  "captionTitle": "🎙️ Live-Untertitel",
+  "captionWait": "Bereit",
+  "captionListening": "Höre zu...",
+  "captionStart": "🎙️ Zuhören starten",
+  "captionStop": "⏹️ Stoppen",
+  "captionClear": "🗑️ Löschen",
+  "captionPlaceholder": "Gesprochenes erscheint hier als Untertitel",
+  "inputTitle": "✏️ Eingeben und anzeigen",
+  "inputPlaceholder": "Geben Sie ein, was Sie sagen möchten...",
+  "btnShow": "📢 Anzeigen",
+  "btnSave": "💾 Speichern",
+  "savedTitle": "💾 Gespeicherte Karten",
+  "speakAgain": "🔊 Nochmal hören",
+  "translateLabel": "🌐 In anderen Sprachen anzeigen",
+  "translateHint": "Übersetze...",
+  "speakTranslation": "🔊 Hören",
+  "captionTranslateHint": "🌐 Untertitel übersetzen",
+  "welcomeTitle": "Willkommen bei\nKommunikationskarten!",
+  "welcomeSubtitle": "Diese App wurde entwickelt, um<br><strong>Menschen mit Hörbehinderung</strong> bei der Kommunikation zu helfen.",
+  "startBtn": "Loslegen 🤟",
+  "closeBtn": "✕ Schließen",
+  "features": [
+   [
+    "📋",
+    "Karte auswählen",
+    "Kommunizieren Sie mit situationsbezogenen Karten"
+   ],
+   [
+    "✏️",
+    "Eingeben und anzeigen",
+    "Geben Sie ein, was Sie sagen möchten"
+   ],
+   [
+    "⭐",
+    "Favoriten speichern",
+    "Lange drücken um eine Karte zu speichern"
+   ],
+   [
+    "🎙️",
+    "Live-Untertitel",
+    "Tippen Sie auf den 🎙️-Button unten rechts"
+   ]
+  ],
+  "detailFeatures": [
+   [
+    "📋",
+    "Karte auswählen",
+    "Tippen Sie auf eine Karte. Lange drücken für Ausblenden/Favoriten"
+   ],
+   [
+    "✏️",
+    "Eingeben und anzeigen",
+    "Verwenden Sie die Eingabeschaltfläche oben. Häufig verwendete Sätze können gespeichert werden"
+   ],
+   [
+    "⭐",
+    "Favoriten speichern",
+    "Lange drücken um eine Karte zu den Favoriten hinzuzufügen"
+   ],
+   [
+    "🔍",
+    "Karten suchen",
+    "Geben Sie in der Suchleiste ein um die gewünschte Karte zu finden"
+   ],
+   [
+    "🌐",
+    "Sprache und Übersetzung",
+    "Wählen Sie oben eine Sprache aus. Tippen Sie auf eine Karte um sie zu übersetzen"
+   ],
+   [
+    "🎙️",
+    "Live-Untertitel",
+    "Tippen Sie auf den 🎙️-Button unten rechts. Im Vollbildmodus ist auch Übersetzung möglich"
+   ],
+   [
+    "📲",
+    "Wie eine App verwenden",
+    "Wählen Sie Zum Startbildschirm hinzufügen im Browser-Menü"
+   ]
+  ],
+  "warningText": "Die Untertitelübersetzung verwendet einen kostenlosen Dienst und kann ungenau sein. Bitte nur als Referenz verwenden.",
+  "feedbackText": "💌 Haben Sie Feedback? Schreiben Sie uns · haen0924@gmail.com",
+  "popupFeedback": "💌 Feedback senden",
+  "helpBtn": "❓ Hilfe",
+  "fullscreen": "⛶ Vollbild",
+  "miniClear": "🗑️ Löschen",
+  "fontSize": "🔤 Schriftgröße",
+  "androidWarningCaption": "⚠️ Untertitel können auf Android instabil sein.",
+  "androidWarningPopup": "📱 Live-Untertitel können auf Android instabil sein.",
+  "favoriteTitle": "⭐ Favoritenkarten",
+  "favoriteAdd": "⭐ Zu Favoriten hinzufügen",
+  "favoriteAdded": "⭐ Zu Favoriten hinzugefügt!",
+  "favoriteAlready": "Bereits in den Favoriten!",
+  "versionTitle": "🤟 Version wählen",
+  "versionSub": "Sie können es jederzeit über die Kopfzeile ändern",
+  "vEmoji": "😊 Mit Emojis",
+  "vText": "📝 Nur Text",
+  "vSelectBtn": "Auswählen",
+  "setupTitle": "Ersteinrichtung",
+  "setupLang": "Sprache",
+  "setupVersion": "Kartenstil",
+  "setupIntro": "Eine App, um dem Gegenüber Satzkarten zu zeigen. Tippen Sie auf eine Karte, um sie groß anzuzeigen.",
+  "setupStart": "Loslegen 🤟",
+  "myCards": "⭐ Meine Karten",
+  "emptyMy": "Karte lange drücken oder ⋯ tippen zum Hinzufügen",
+  "emptySaved": "Gespeicherte eigene Sätze erscheinen hier",
+  "captionFrom": "Sprache des Gegenübers",
+  "captionTo": "Übersetzen in",
+  "settings": "⚙️ Einstellungen",
+  "settingsFont": "Schriftgröße",
+  "settingsVoice": "Automatisch vorlesen",
+  "settingsVersion": "Kartenstil",
+  "hiddenRestore": "Ausgeblendete Karten wiederherstellen",
+  "hiddenTitle": "Ausgeblendete Karten",
+  "noHidden": "Keine ausgeblendeten Karten",
+  "restore": "Wiederherstellen",
+  "optShow": "👁️ Groß anzeigen",
+  "optFav": "⭐ Zu Meine Karten hinzufügen",
+  "optUnfav": "⭐ Aus Meine Karten entfernen",
+  "optHide": "🗑️ Diese Karte ausblenden",
+  "optDelete": "🗑️ Löschen",
+  "hiddenToast": "Karte ausgeblendet",
+  "undo": "↩️ Rückgängig",
+  "added": "⭐ Zu Meine Karten hinzugefügt",
+  "removed": "Aus Meine Karten entfernt",
+  "errTranslate": "Übersetzung fehlgeschlagen. Bitte Verbindung prüfen und erneut versuchen.",
+  "errStt": "Dieser Browser unterstützt keine Spracherkennung. Bitte Chrome verwenden.",
+  "errMic": "Bitte Mikrofonzugriff erlauben.",
+  "needText": "Bitte geben Sie ein, was Sie sagen möchten",
+  "close": "Schließen",
+  "speakBtn": "🔊 Vorlesen",
+  "translateTo": "In anderen Sprachen anzeigen",
+  "helpTitle": "Anleitung",
+  "helpItems": [
+   [
+    "📋",
+    "Karte antippen",
+    "Tippen Sie auf eine Karte, um sie groß anzuzeigen"
+   ],
+   [
+    "⋯",
+    "Kartenmenü",
+    "Tippen Sie auf ⋯ an einer Karte (oder lange drücken), um sie hinzuzufügen oder auszublenden"
+   ],
+   [
+    "⭐",
+    "Meine Karten",
+    "Häufige Karten stehen unter Meine Karten, unter der Suche"
+   ],
+   [
+    "✏️",
+    "Eingeben und anzeigen",
+    "Geben Sie Ihren Text ein, zeigen Sie ihn an und speichern Sie ihn für später"
+   ],
+   [
+    "🎙️",
+    "Live-Untertitel",
+    "Tippen Sie unten auf 🎙️, um das Gesprochene zu lesen. Die Sprache des Gegenübers ist wählbar"
+   ]
+  ]
+ },
+ "zh": {
+  "header": "🤟 快速沟通卡片",
+  "changeVersion": "切换版本",
+  "fontLabel": "🔤 字体",
+  "fontSm": "小",
+  "fontLg": "大",
+  "voiceLabel": "🔊 语音",
+  "voiceOn": "开",
+  "voiceOff": "关",
+  "langLabel": "🌐 语言",
+  "quickInput": "✏️ 输入并展示",
+  "captionBtn": "🎙️ 实时字幕",
+  "searchPlaceholder": "🔍 搜索卡片...",
+  "tabAll": "全部",
+  "captionTitle": "🎙️ 实时字幕",
+  "captionWait": "等待中",
+  "captionListening": "正在聆听...",
+  "captionStart": "🎙️ 开始聆听",
+  "captionStop": "⏹️ 停止",
+  "captionClear": "🗑️ 清除",
+  "captionPlaceholder": "对方说的话将在这里以字幕形式显示",
+  "inputTitle": "✏️ 输入并展示",
+  "inputPlaceholder": "请输入您想传达的话...",
+  "btnShow": "📢 展示",
+  "btnSave": "💾 保存",
+  "savedTitle": "💾 已保存卡片",
+  "favoriteTitle": "⭐ 常用卡片",
+  "favoriteAdd": "⭐ 添加到常用卡片",
+  "favoriteAdded": "⭐ 已添加到常用卡片！",
+  "favoriteAlready": "已经在常用卡片中了！",
+  "speakAgain": "🔊 再次播放",
+  "translateLabel": "🌐 用其他语言查看",
+  "translateHint": "翻译中...",
+  "speakTranslation": "🔊 收听",
+  "captionTranslateHint": "🌐 翻译字幕",
+  "welcomeTitle": "欢迎使用\n沟通卡片！",
+  "welcomeSubtitle": "这款应用是为了帮助<strong>听障人士沟通</strong>而开发的。",
+  "startBtn": "开始使用 🤟",
+  "closeBtn": "✕ 关闭",
+  "features": [
+   [
+    "📋",
+    "选择卡片",
+    "使用场景卡片进行沟通"
+   ],
+   [
+    "✏️",
+    "直接输入",
+    "输入您想表达的内容并展示"
+   ],
+   [
+    "⭐",
+    "保存常用卡片",
+    "长按卡片可保存到收藏夹"
+   ],
+   [
+    "🎙️",
+    "实时字幕",
+    "点击右下角🎙️按钮查看实时字幕"
+   ]
+  ],
+  "detailFeatures": [
+   [
+    "📋",
+    "选择卡片",
+    "点击卡片展示给对方。长按可显示隐藏/收藏选项"
+   ],
+   [
+    "✏️",
+    "直接输入",
+    "使用顶部输入按钮输入想说的话。常用句子可以保存"
+   ],
+   [
+    "⭐",
+    "保存常用卡片",
+    "长按卡片添加到收藏夹，可在搜索栏下方快速使用"
+   ],
+   [
+    "🔍",
+    "搜索卡片",
+    "在搜索栏输入即可快速找到所需卡片"
+   ],
+   [
+    "🌐",
+    "切换语言·翻译",
+    "在顶部选择语言可切换所有卡片。点击卡片可翻译成其他语言"
+   ],
+   [
+    "🎙️",
+    "实时字幕",
+    "点击右下角🎙️按钮查看实时字幕。全屏模式下还支持翻译"
+   ],
+   [
+    "📲",
+    "像应用一样使用",
+    "在浏览器菜单选择添加到主屏幕，即可像应用一样启动"
+   ]
+  ],
+  "warningText": "实时字幕翻译使用免费服务，翻译质量可能较低。请仅作参考使用。",
+  "feedbackText": "💌 有任何意见或反馈，请发送邮件 · haen0924@gmail.com",
+  "popupFeedback": "💌 发送反馈",
+  "helpBtn": "❓ 使用说明",
+  "fullscreen": "⛶ 全屏",
+  "miniClear": "🗑️ 清除",
+  "fontSize": "🔤 字体大小",
+  "androidWarningCaption": "⚠️ 在安卓设备上，字幕可能不稳定。",
+  "androidWarningPopup": "📱 在安卓设备上，实时字幕可能不稳定。",
+  "versionTitle": "🤟 请选择版本",
+  "versionSub": "随时可通过顶部按钮更改",
+  "vEmoji": "😊 有表情符号",
+  "vText": "📝 仅文字",
+  "vSelectBtn": "选择",
+  "setupTitle": "初次设置",
+  "setupLang": "语言",
+  "setupVersion": "卡片样式",
+  "setupIntro": "这是向对方展示文字卡片的应用。点击卡片即可放大显示。",
+  "setupStart": "开始使用 🤟",
+  "myCards": "⭐ 我的卡片",
+  "emptyMy": "长按卡片或点击 ⋯ 按钮即可添加",
+  "emptySaved": "保存的自定义句子会显示在这里",
+  "captionFrom": "对方说的语言",
+  "captionTo": "翻译成",
+  "settings": "⚙️ 设置",
+  "settingsFont": "字体大小",
+  "settingsVoice": "自动朗读",
+  "settingsVersion": "卡片样式",
+  "hiddenRestore": "恢复隐藏的卡片",
+  "hiddenTitle": "隐藏的卡片",
+  "noHidden": "没有隐藏的卡片",
+  "restore": "恢复",
+  "optShow": "👁️ 放大显示",
+  "optFav": "⭐ 添加到我的卡片",
+  "optUnfav": "⭐ 从我的卡片移除",
+  "optHide": "🗑️ 隐藏此卡片",
+  "optDelete": "🗑️ 删除",
+  "hiddenToast": "已隐藏卡片",
+  "undo": "↩️ 撤销",
+  "added": "⭐ 已添加到我的卡片",
+  "removed": "已从我的卡片移除",
+  "errTranslate": "翻译失败。请检查网络后重试。",
+  "errStt": "此浏览器不支持语音识别，请使用 Chrome。",
+  "errMic": "请允许使用麦克风。",
+  "needText": "请输入要表达的内容",
+  "close": "关闭",
+  "speakBtn": "🔊 朗读",
+  "translateTo": "用其他语言查看",
+  "helpTitle": "使用说明",
+  "helpItems": [
+   [
+    "📋",
+    "点击卡片",
+    "点击卡片即可放大展示给对方"
+   ],
+   [
+    "⋯",
+    "卡片菜单",
+    "点击卡片上的 ⋯（或长按）可添加到我的卡片或隐藏"
+   ],
+   [
+    "⭐",
+    "我的卡片",
+    "常用卡片会集中在搜索栏下方的我的卡片"
+   ],
+   [
+    "✏️",
+    "直接输入",
+    "输入想说的话并展示，保存后下次还能用"
+   ],
+   [
+    "🎙️",
+    "实时字幕",
+    "点击底部 🎙️ 按钮，把对方说的话看成字幕。可选择对方的语言"
+   ]
+  ]
+ }
+}
